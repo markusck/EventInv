@@ -1,3 +1,0 @@
-# Hub noktası: oyunda /eventinv sethub
-# Etkinlikteyken oyuncuların kullanabileceği komutlar (/ olmadan)
-allowed-commands: [msg, r, hub, spawn]
