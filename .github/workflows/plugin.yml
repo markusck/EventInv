@@ -1,0 +1,14 @@
+name: EventInv
+version: 1.0.0
+main: dev.eventinv.EventInvPlugin
+api-version: '1.21.10'
+depend: [WorldEdit, WorldGuard]
+commands:
+  eventinv:
+    description: Etkinlik envanteri yönetimi
+    usage: "/eventinv <menu|create|delete|edit|set|info|list|reload|sethub|setrespawn> [isim] [wgBolge]"
+permissions:
+  eventinv.admin:
+    default: op
+  eventinv.bypass:
+    default: false
